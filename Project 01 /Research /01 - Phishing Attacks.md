@@ -1,7 +1,6 @@
 
 # 01 — Phishing Attacks
-
-**Project:** InternCircle – Project 01: Cyber Threat Landscape Brief  
+ 
 **Target audience:** College students  
 **Research topic:** Phishing  
 **Research status:** Research draft  
