@@ -1,6 +1,6 @@
 
 
-**Reviewer:**Hirkur Birlingeshwar Babu
+**Reviewer:** Hirkur Birlingeshwar Babu
 **Network Reviewed:** Personal / Family Home Wi-Fi Network (Permission confirmed prior to review)  
 **Date of Review:** 16 December 2026  
 **Guidance Referenced:** CISA Home Network Security Tips (`cisa.gov`)
@@ -63,10 +63,3 @@
 1. **Cybersecurity and Infrastructure Security Agency (CISA).** *Home Network Security* & *Module 5: Securing Your Home Wi-Fi.* https://www.cisa.gov
 2. **InternCircle Cybersecurity Task Guide.** *Project 04: Home Network Security Checklist.*
 ```[cite: 10, 11, 12]
-
----
-
-### Fast 15-Minute Execution Checklist
-1. **Log into your router admin page** (check the sticker on the router for the local IP like `192.168.0.1` or `192.168.1.1`) and take quick "Before" screenshots for yourself[cite: 10, 11].
-2. **Apply the safe changes** above (admin password, WPA2-AES/WPA3, disable remote management & WPS, check firmware, enable Guest Wi-Fi) and verify updates/backups on your phone and laptop[cite: 11].
-3. **Take "After" screenshots**, crop/blur out your Wi-Fi name, passwords, MACs, and IPs, replace the bracketed `[...]` notes in the template with your real results, export to **PDF**, and upload to your GitHub/Drive link[cite: 11, 12].
